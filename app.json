@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Sesli Sohbet",
+    "slug": "sesli-sohbet-uygulamasi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.wanted.seslisohbet"
+    }
+  }
+}
+
